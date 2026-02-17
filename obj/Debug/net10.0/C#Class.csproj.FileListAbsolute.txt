@@ -1,0 +1,14 @@
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\bin\Debug\net10.0\C#Class.exe
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\bin\Debug\net10.0\C#Class.deps.json
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\bin\Debug\net10.0\C#Class.runtimeconfig.json
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\bin\Debug\net10.0\C#Class.dll
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\bin\Debug\net10.0\C#Class.pdb
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\obj\Debug\net10.0\C#Class.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\obj\Debug\net10.0\C#Class.AssemblyInfoInputs.cache
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\obj\Debug\net10.0\C#Class.AssemblyInfo.cs
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\obj\Debug\net10.0\C#Class.csproj.CoreCompileInputs.cache
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\obj\Debug\net10.0\C#Class.dll
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\obj\Debug\net10.0\refint\C#Class.dll
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\obj\Debug\net10.0\C#Class.pdb
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\obj\Debug\net10.0\C#Class.genruntimeconfig.cache
+C:\Users\NEW USER\OneDrive\Desktop\C#Class\obj\Debug\net10.0\ref\C#Class.dll
